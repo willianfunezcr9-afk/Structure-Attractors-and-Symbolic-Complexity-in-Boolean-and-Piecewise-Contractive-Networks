@@ -1,5 +1,7 @@
 # Structure, Attractors, and Symbolic Complexity in Boolean and Piecewise Contractive Networks
 
+Code and data for a doctoral thesis on dominant vertices and attractors in Boolean networks, and symbolic complexity and mean-field models in piecewise contractive networks.
+
 Computational companion for the doctoral thesis of William Alberto Funez Izaguirre (UASLP).
 
 | Directory | Thesis component |
