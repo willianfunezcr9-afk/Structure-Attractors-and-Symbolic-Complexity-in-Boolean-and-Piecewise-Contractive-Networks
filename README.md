@@ -6,7 +6,6 @@ Computational companion for the doctoral thesis of William Alberto Funez Izaguir
 
 | Directory | Thesis component |
 | --- | --- |
-| [clover-dominant-vertices](clover-dominant-vertices/) | Boolean networks: dominant vertices, induced dynamics and the attractor landscape of signed clover networks (Part I). |
 | [boolean_networks](boolean_networks/) | Part I, Section 4.7: code, data, figures and tables for the exact signed clover ensemble and the seeded sample. |
 | [pcn](pcn/) | Piecewise contractive networks: symbolic complexity, experiment summaries and mean-field comparisons (Part II). |
 
