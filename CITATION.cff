@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the thesis and the article below."
+title: "Structure, Attractors and Symbolic Complexity in Boolean and Piecewise Contractive Networks: computational material"
+type: software
+authors:
+  - family-names: "Funez Izaguirre"
+    given-names: "William Alberto"
+    affiliation: "Instituto de Física, Universidad Autónoma de San Luis Potosí"
+repository-code: "https://github.com/willianfunezcr9-afk/Structure-Attractors-and-Symbolic-Complexity-in-Boolean-and-Piecewise-Contractive-Networks"
+references:
+  - type: article
+    title: "Dominant vertices and attractors' landscape for Boolean networks"
+    authors:
+      - family-names: "España"
+        given-names: "Andrea"
+      - family-names: "Funez"
+        given-names: "William"
+      - family-names: "Ugalde"
+        given-names: "Edgardo"
+    journal: "Discrete and Continuous Dynamical Systems - Series B"
+    year: 2026
+    doi: "10.3934/dcdsb.2026051"
