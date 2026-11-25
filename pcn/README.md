@@ -3,7 +3,7 @@
 - `simulation/CMCTJulia.ipynb` is the recovered Julia sweep notebook. It records an example with `N=8`, `p=0.2`, `Ni=5120`, and `T=150`, and exports summaries with the archived CSV schema. Its kernelspec is Julia 1.12. It imports Random, DelimitedFiles and Plots.
 - `data/sweeps/` contains the 32 archived summary CSVs from `Complejidad/CMT/`, grouped by threshold (0.3 or 0.5), network size (8–11) and p (0.2, 0.4, 0.6 or 0.8). Every CSV covers ten a values and eleven q values.
 - `verify_sweep_data.py` checks all 3,520 rows and recomputes the 80 thesis averages and sample standard deviations for terminal counts and relaxation factors. This verifies the aggregation from the archival summaries.
-- [reproducibility](reproducibility/README.md) contains the archived mean-field comparison, Octave references (including `Bin.m` and `regresion.m`), and Python scripts that reconstruct figures and tables and check one- and two-vertex examples.
+- [reproducibility](reproducibility/README.md) contains the archived mean-field comparison, Octave references (including `Bin.m` and `regresion.m`), and historical checks for the diagnostic table and one- and two-vertex examples. Use the [audited Part II workflow](../piecewise_contractive_networks/) to regenerate the current thesis figures and tables.
 
 ## Rerunning the simulations
 
